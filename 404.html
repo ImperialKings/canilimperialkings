@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Canil Imperial Kings</title>
+    <script>
+      // Fallback para a navegação SPA no GitHub Pages.
+      var locationInfo = window.location;
+      var knownRoutes = ["sobre", "racas", "filhotes", "reprodutores", "contato", "404"];
+      var parts = locationInfo.pathname.split("/").filter(Boolean);
+      var firstPart = parts[0] || "";
+      var isRootSite = knownRoutes.indexOf(firstPart) !== -1 || firstPart === "";
+      var basePath = isRootSite ? "" : "/" + firstPart;
+      var routeParts = isRootSite ? parts : parts.slice(1);
+      var routePath = "/" + routeParts.join("/");
+      var query = locationInfo.search ? "&" + locationInfo.search.slice(1) : "";
+
+      locationInfo.replace(
+        locationInfo.protocol + "//" + locationInfo.host + basePath + "/?p=" +
+        encodeURIComponent(routePath) + query + locationInfo.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
