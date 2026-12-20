@@ -1,27 +1,42 @@
-<!doctype html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
-    <title>Canil Imperial Kings - Spitz Alemão e Yorkshire</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/canilimperialkings/assets/index-Cn6wYqzh.js"></script>
-    <link rel="modulepreload" crossorigin href="/canilimperialkings/assets/vendor-Dzbn_oUu.js">
-    <link rel="modulepreload" crossorigin href="/canilimperialkings/assets/ui-BC2BHdHU.js">
-    <link rel="stylesheet" crossorigin href="/canilimperialkings/assets/index-DMgg60sm.css">
-  </head>
-
-  <body>
-    <div id="root"></div>
-    <script
-      defer
-      src="https://manus-analytics.com/umami"
-      data-website-id="ee03ee3b-fefd-4c8f-9a9e-12ec0e5945fd"></script>
-  </body>
-
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Conheça o Canil Imperial Kings, nossos Spitz Alemães, Yorkshire e filhotes disponíveis.">
+<title>Canil Imperial Kings | Spitz Alemão e Yorkshire</title>
+<meta property="og:title" content="Canil Imperial Kings">
+<meta property="og:description" content="Conheça nossa história, nossas raças e nossos filhotes.">
+<meta property="og:image" content="https://imperialkings.github.io/canilimperialkings/assets/logo.webp">
+<meta name="theme-color" content="#faf4eb">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="head-inner">
+    <a class="brand" href="#inicio" aria-label="Imperial Kings, início"><span class="brand-crown">♛</span><span>IMPERIAL KINGS<small>CANIL</small></span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Menu principal"></nav>
+    <a class="btn btn-small" href="#contato">Fale conosco</a>
+  </div>
+</header>
+<main id="main"></main>
+<footer>
+  <div class="footer-grid wrapper"><div><a href="#inicio" class="brand footer-brand"><span class="brand-crown">♛</span><span>IMPERIAL KINGS<small>CANIL</small></span></a><p>Amor, dedicação e respeito aos nossos cães.</p></div><div><h3>Explore</h3><a href="#sobre">Nossa história</a><a href="#filhotes">Filhotes disponíveis</a><a href="#reprodutores">Nossos reprodutores</a></div><div><h3>Contato</h3><a href="https://wa.me/5511961097101" target="_blank" rel="noopener">(11) 96109-7101</a><a href="https://www.instagram.com/canil.imperialkings/" target="_blank" rel="noopener">@canil.imperialkings</a></div></div>
+  <div class="footer-bottom">© Imperial Kings · Todos os direitos reservados.</div>
+</footer>
+<a class="floating-wa" href="https://wa.me/5511961097101?text=Ol%C3%A1%2C%20Drikka!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Canil%20Imperial%20Kings." target="_blank" rel="noopener" aria-label="Conversar com a Drikka no WhatsApp"> <span>◉</span> WhatsApp</a>
+<dialog id="gallery" aria-label="Galeria do filhote"><div id="gallery-content"></div></dialog>
+<script>
+  // Preserve old GitHub Pages links without losing campaign parameters.
+  const legacyParams = new URLSearchParams(location.search);
+  const legacyPath = (legacyParams.get('p') || '').replace(/^\/+|\/+$/g, '');
+  if (!location.hash && /^(sobre|racas(?:\/(?:spitz|york))?|filhotes|reprodutores|contato|dicas)$/.test(legacyPath)) {
+    legacyParams.delete('p');
+    const remainder = legacyParams.toString();
+    history.replaceState(null, '', location.pathname + (remainder ? '?' + remainder : '') + '#' + legacyPath);
+  }
+</script>
+<script src="app.js"></script>
+</body>
 </html>
