@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Imperial Kings | Página não encontrada</title>
 <script>
-const root='/canilimperialkings/';
+const root=location.hostname==='imperialkings.github.io'?'/canilimperialkings/':'/';
 const route=location.pathname.slice(root.length).replace(/^\/+|\/+$/g,'');
 if (/^(sobre|racas(?:\/(?:spitz|york))?|filhotes|reprodutores|contato|dicas)$/.test(route)) location.replace(root+location.search+'#'+route);
 </script>
-</head><body><h1>Página não encontrada</h1><a href="/canilimperialkings/">Voltar ao Canil Imperial Kings</a></body></html>
+</head><body><h1>Página não encontrada</h1><a id="home-link" href="/">Voltar ao Canil Imperial Kings</a><script>document.getElementById("home-link").href=root;</script></body></html>
